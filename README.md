@@ -4,22 +4,68 @@ A local agent factory for a short brief and a folder of reference files. It prod
 
 **Start reviewing** with the [nine requirement checks](docs/REVIEW.md), [HR report](runs/hr/final_report.md) and [procurement report](runs/procurement/final_report.md). The reports open without installing any dependencies.
 
-## Run on Windows
+## How to run ForgeAI as an evaluator
 
-Extract the entire archive. Open PowerShell inside the folder containing this file. Python 3.13 was used for verification. On a fresh machine, install Python first and enable it on PATH.
+These steps use Windows PowerShell and Python 3.13. Install Python with the PATH option enabled. Git is only needed if you clone the repository.
+
+### 1. Get the project
+
+On GitHub, select **Code > HTTPS** and copy the repository URL. If the repository is private, sign in with an account that has access. Run these commands in PowerShell and paste the URL when prompted.
+
+~~~powershell
+$repo = Read-Host "Paste the GitHub HTTPS clone URL"
+git clone $repo ForgeAI
+cd ForgeAI
+~~~
+
+Alternatively, extract the entire submission ZIP and open PowerShell in the folder containing `app.py` and `requirements.txt`.
+
+### 2. Install the Python dependencies
 
 ~~~powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m unittest discover -v
+~~~
+
+### 3. Set up the local AI models
+
+For the full AI demo, run the following once if the models are missing. You can skip this step to inspect recorded results or build an offline agent.
+
+~~~powershell
+.\SetupAI.bat
+~~~
+
+The script installs Ollama through WinGet if needed and downloads approximately 3.3 GB of model weights. No paid API key is required.
+
+| Model | Role |
+|---|---|
+| `qwen2.5:3b` | Agent planning, answers and optimization |
+| `all-minilm` | Semantic search |
+| `llama3.2:1b` | Independent answer review |
+
+### 4. Launch the application
+
+~~~powershell
 .\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1
 ~~~
 
-The default page is http://127.0.0.1:8501. To use the same virtual environment for the commands below, replace python with .\.venv\Scripts\python.exe. Alternatively, Start.bat uses Python on PATH and installs missing packages. The interface starts on the recorded procurement run.
+Open [ForgeAI on localhost](http://127.0.0.1:8501) if the browser does not open automatically. The dashboard starts on the recorded procurement run. For a fresh run, select **Builder**, choose a demo or upload documents, select **Local AI** or **Offline**, and click **Build and evaluate**.
 
-### Local AI
+You can also double-click `Start.bat`. It uses Python on PATH and installs missing dependencies. The command above uses the isolated virtual environment.
 
-Run SetupAI.bat once on a Windows machine without the models. It installs Ollama through WinGet if needed and pulls qwen2.5:3b, all-minilm and llama3.2:1b. Allow several GB of disk space and time for first startup. No API key is needed. Weights are separate from this repository. ForgeAI starts a loopback Ollama server on port 11439 when needed, requesting CUDA device 0. Model placement depends on available hardware. The recorded runs used an RTX 3060 Laptop GPU with 6 GB VRAM. The original Ollama service on 11434 can remain running.
+### 5. Verify the installation
+
+Open a second PowerShell window in the same project folder, or stop Streamlit with Ctrl+C first. The automated tests run without downloading models.
+
+~~~powershell
+.\.venv\Scripts\python.exe -m unittest discover -v
+~~~
+
+The verified submission ran 33 tests and finished with `OK`. To use this environment for the CLI examples below, replace `python` with `.\.venv\Scripts\python.exe`.
+
+### Local runtime details
+
+ForgeAI starts a loopback Ollama server on port 11439 when needed, requesting CUDA device 0. Model placement depends on available hardware. The recorded runs used an RTX 3060 Laptop GPU with 6 GB VRAM. The original Ollama service on 11434 can remain running.
 
 For other systems, install the same models and run OLLAMA_HOST=127.0.0.1:11439 ollama serve in a separate terminal. The UI and CLI expect that endpoint. To run without models, select Builder, choose a demo or upload files, select Offline and build. The included GPU definitions require Ollama for model-based questions. Semantic search needs MiniLM. Local AI uses Qwen and MiniLM, plus Llama for independent review when available. The dashboard identifies the active reviewer.
 

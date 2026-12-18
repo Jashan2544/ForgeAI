@@ -8,16 +8,33 @@ The app comes with two assistants you can try right away. **Human resources** an
 
 ## Run the app on Windows
 
-**Already set up?** Double-click **Start.bat** in the project folder. If your browser doesn't open, go to [http://localhost:8501](http://localhost:8501). Keep the terminal open while you use the app. Press **Ctrl+C** there to stop it.
+Install [Python](https://www.python.org/downloads/) and select **Add Python to PATH**. ForgeAI was tested with Python 3.13.
 
-### First time using ForgeAI?
+On GitHub, choose **Code ? Download ZIP** and extract it. Open the folder that contains both `app.py` and `requirements.txt`. Click the File Explorer address bar, type `powershell`, and press Enter.
 
-1. Install [Python](https://www.python.org/downloads/) and select **Add Python to PATH** during setup. ForgeAI was tested with Python 3.13.
-2. On GitHub, choose **Code → Download ZIP**. Extract the ZIP and open the folder containing `app.py`. If you already have the project folder, skip this step.
-3. To chat with the two prebuilt assistants, run **SetupAI.bat** once. It installs Ollama, the program that runs AI models on your computer, and downloads about 3.3 GB of models. No paid API key is needed.
-4. Double-click **Start.bat**. The first launch may take a few minutes while Python installs the required packages.
+**First time only**, install the required packages.
 
-**Want to try it without downloading AI models?** Skip step 3. You can still view the saved results. To chat, go to **Builder**, choose a demo, select **Offline**, and click **Build and evaluate**.
+~~~powershell
+python -m pip install -r requirements.txt
+~~~
+
+**For the full AI features**, run this once and wait for it to finish. It installs Ollama and downloads about 3.3 GB of models. You can skip this step for Offline mode.
+
+~~~powershell
+.\SetupAI.bat
+~~~
+
+**Start ForgeAI** with this command every time you want to use it.
+
+~~~powershell
+python -m streamlit run app.py --server.address 127.0.0.1
+~~~
+
+Open [http://127.0.0.1:8501](http://127.0.0.1:8501) if the browser does not open automatically. If the terminal shows a different port, use the address it prints. Keep PowerShell open while using the app. Press **Ctrl+C** to stop it.
+
+You can also double-click **Start.bat** in the project folder to launch the app.
+
+**Want to try it without downloading AI models?** Skip SetupAI.bat. You can still view the saved results. To chat, go to **Builder**, choose a demo, select **Offline**, and click **Build and evaluate**.
 
 ## Try the two assistants
 
@@ -102,7 +119,7 @@ git clone $repo ForgeAI
 cd ForgeAI
 ~~~
 
-### Install and start the app manually
+### Use a separate Python environment (optional)
 
 Run these commands from the folder containing `app.py`. The first command creates a separate Python environment for this project.
 

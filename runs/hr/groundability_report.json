@@ -1,0 +1,54 @@
+{
+  "rejected": [],
+  "matched": [
+    "annual",
+    "benefits",
+    "employees",
+    "expenses",
+    "leave",
+    "overtime"
+  ],
+  "unmatched": [
+    "concise",
+    "friendly",
+    "not",
+    "salaries",
+    "tone",
+    "understand",
+    "use"
+  ],
+  "best_similarity": 0.3715335726737976,
+  "topics": [
+    {
+      "topic": "annual leave",
+      "status": "evidence found",
+      "sources": [
+        "C2",
+        "C10",
+        "C1"
+      ]
+    },
+    {
+      "topic": "benefits",
+      "status": "evidence found",
+      "sources": [
+        "C7",
+        "C17"
+      ]
+    },
+    {
+      "topic": "expenses",
+      "status": "evidence found",
+      "sources": [
+        "C5"
+      ]
+    },
+    {
+      "topic": "overtime rules",
+      "status": "evidence found",
+      "sources": [
+        "C15"
+      ]
+    }
+  ]
+}

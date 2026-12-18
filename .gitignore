@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+saved_agents/
+private/
+scratch/
+*.log
+*.zip
+.pytest_cache/

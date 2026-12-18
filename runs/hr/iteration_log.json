@@ -1,0 +1,19 @@
+[
+  {
+    "iteration": 1,
+    "target_cases": [
+      "D008",
+      "D011",
+      "D027",
+      "D028"
+    ],
+    "patch": {
+      "quote_threshold": 0.65
+    },
+    "strategy": "quote",
+    "diagnosis": "The question 'How many days of unused annual leave can carry over annually?' has an incomplete answer in the provided examples. The correct answer is not provided, but the reference suggests that five days of unused annual leave can carry over annually. Using the 'quote' strategy allows us to directly use the reference information to provide a strong match to the question.",
+    "before": 85.7,
+    "after": 100.0,
+    "accepted": true
+  }
+]

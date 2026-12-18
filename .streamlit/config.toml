@@ -1,0 +1,13 @@
+[theme]
+base="light"
+primaryColor="#087A65"
+backgroundColor="#F5F7FA"
+secondaryBackgroundColor="#FFFFFF"
+textColor="#122638"
+[theme.sidebar]
+backgroundColor="#102434"
+secondaryBackgroundColor="#203B4D"
+textColor="#ECF5FA"
+primaryColor="#66E1BD"
+[client]
+toolbarMode="minimal"

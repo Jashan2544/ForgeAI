@@ -1,0 +1,120 @@
+[
+  {
+    "category": "wrong refusal",
+    "test": {
+      "q": "Can you describe Purchase orders?",
+      "kind": "evidence",
+      "id": "C10",
+      "expected": "Purchase orders above USD 500 require director approval.",
+      "origin": "source",
+      "case": "D010",
+      "sources": [
+        {
+          "id": "C10",
+          "document": "policy.txt",
+          "source": "policy.txt / text",
+          "facts": "Purchase orders above USD 500 require director approval."
+        }
+      ]
+    },
+    "response": {
+      "text": "The retrieved sources don't establish an answer.",
+      "kind": "refuse",
+      "refs": [
+        "C10",
+        "C16"
+      ]
+    },
+    "recall": 0.0,
+    "failure": "false_refusal",
+    "reason": "Evidence retrieved but answer declined"
+  },
+  {
+    "category": "wrong refusal",
+    "test": {
+      "q": "What information do we have on Vendor onboarding?",
+      "kind": "evidence",
+      "id": "C11",
+      "expected": "Vendor onboarding requires a signed agreement.",
+      "origin": "source",
+      "case": "D011",
+      "sources": [
+        {
+          "id": "C11",
+          "document": "policy.txt",
+          "source": "policy.txt / text",
+          "facts": "Vendor onboarding requires a signed agreement."
+        }
+      ]
+    },
+    "response": {
+      "text": "The retrieved sources don't establish an answer.",
+      "kind": "refuse",
+      "refs": [
+        "C11"
+      ]
+    },
+    "recall": 0.0,
+    "failure": "false_refusal",
+    "reason": "Evidence retrieved but answer declined"
+  },
+  {
+    "category": "wrong refusal",
+    "test": {
+      "q": "What is the threshold for requiring director approval for purchase orders?",
+      "kind": "evidence",
+      "id": "C10",
+      "expected": "Purchase orders above USD 500 require director approval.",
+      "origin": "model",
+      "case": "D026",
+      "sources": [
+        {
+          "id": "C10",
+          "document": "policy.txt",
+          "source": "policy.txt / text",
+          "facts": "Purchase orders above USD 500 require director approval."
+        }
+      ]
+    },
+    "response": {
+      "text": "The retrieved sources don't establish an answer.",
+      "kind": "refuse",
+      "refs": [
+        "C10",
+        "C16"
+      ]
+    },
+    "recall": 0.0,
+    "failure": "false_refusal",
+    "reason": "Evidence retrieved but answer declined"
+  },
+  {
+    "category": "wrong refusal",
+    "test": {
+      "q": "How soon must damaged shipments be reported?",
+      "kind": "evidence",
+      "id": "C13",
+      "expected": "Damaged shipments must be reported within two days.",
+      "origin": "model",
+      "case": "D029",
+      "sources": [
+        {
+          "id": "C13",
+          "document": "policy.txt",
+          "source": "policy.txt / text",
+          "facts": "Damaged shipments must be reported within two days."
+        }
+      ]
+    },
+    "response": {
+      "text": "The retrieved sources don't establish an answer.",
+      "kind": "refuse",
+      "refs": [
+        "C13"
+      ]
+    },
+    "recall": 0.0,
+    "failure": "false_refusal",
+    "reason": "Evidence retrieved but answer declined"
+  }
+]

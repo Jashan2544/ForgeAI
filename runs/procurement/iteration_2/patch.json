@@ -1,0 +1,16 @@
+{
+  "iteration": 2,
+  "target_cases": [
+    "D010",
+    "D026",
+    "D029"
+  ],
+  "patch": {
+    "quote_threshold": 0.65
+  },
+  "strategy": "quote",
+  "diagnosis": "The input examples indicate that the available strategies of retrieve more and tighten are not yielding answers. The 'quote' strategy is chosen as it will attempt to return strong matching excerpts from the available data, which might provide the necessary information to answer the questions.",
+  "before": 90.3,
+  "after": 100.0,
+  "accepted": true
+}

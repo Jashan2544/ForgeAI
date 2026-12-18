@@ -1,0 +1,2 @@
+{"q": "Explain Transit benefits cover monthly bus passes.", "kind": "evidence", "id": "C17", "expected": "Transit benefits cover monthly bus passes.", "case": "H001", "sources": [{"id": "C17", "document": "workplace.txt", "source": "workplace.txt / text", "facts": "Transit benefits cover monthly bus passes."}]}
+{"q": "QuasarXYZ launch?", "kind": "refuse", "case": "H002"}

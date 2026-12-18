@@ -1,0 +1,5 @@
+{"q": "Explain Returns require original packaging.", "kind": "evidence", "id": "C17", "expected": "Returns require original packaging.", "case": "H001", "sources": [{"id": "C17", "document": "policy.txt", "source": "policy.txt / text", "facts": "Returns require original packaging."}]}
+{"q": "QuasarXYZ launch?", "kind": "refuse", "case": "H002"}
+{"q": "What is the price of A101ZZ99?", "kind": "refuse", "case": "H003"}
+{"q": "What is the cost of 7 units of E109?", "kind": "evidence", "expected": "2100", "id": "C9", "origin": "arithmetic", "tools": ["csv", "calculator"], "case": "H004", "sources": [{"id": "C9", "document": "catalog.csv", "source": "catalog.csv / row10", "facts": "SKU: E109 | Item: Tablet | Vendor: Elm | USD: 300 | LeadDays: 10"}]}
+{"q": "What is the total for A101?", "kind": "clarify", "case": "H005"}

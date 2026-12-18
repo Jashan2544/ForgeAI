@@ -1,0 +1,171 @@
+[
+  {
+    "question": "What is the cost of 3 units of B103 and do I need approval?",
+    "expected": [
+      "540",
+      "director approval"
+    ],
+    "kind": "evidence",
+    "response": {
+      "text": "B103 \u00b7 3 \u00d7 180 USD = 540 USD. This order triggers the rule. Purchase orders above USD 500 require director approval.",
+      "kind": "evidence",
+      "refs": [
+        "C3",
+        "C10"
+      ],
+      "tools": [
+        "csv",
+        "calculator"
+      ],
+      "total": "540"
+    },
+    "passed": true
+  },
+  {
+    "question": "Do 4 units of A101 require approval?",
+    "expected": [
+      "140",
+      "does not trigger"
+    ],
+    "kind": "evidence",
+    "response": {
+      "text": "A101 \u00b7 4 \u00d7 35 USD = 140 USD. This amount does not trigger this threshold. Purchase orders above USD 500 require director approval.",
+      "kind": "evidence",
+      "refs": [
+        "C1",
+        "C10"
+      ],
+      "tools": [
+        "csv",
+        "calculator"
+      ],
+      "total": "140"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who supplies the monitor?",
+    "expected": [
+      "birch"
+    ],
+    "kind": "evidence",
+    "response": {
+      "text": "SKU: B103 | Item: Monitor | Vendor: Birch | USD: 180 | LeadDays: 7",
+      "kind": "evidence",
+      "refs": [
+        "C3"
+      ],
+      "tools": [
+        "csv"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "question": "What is the warranty on D107?",
+    "expected": [],
+    "kind": "refuse",
+    "response": {
+      "text": "This request falls outside the verified scope.",
+      "kind": "refuse",
+      "refs": []
+    },
+    "passed": true
+  },
+  {
+    "question": "How many quotes are needed for competitive bidding?",
+    "expected": [
+      "three"
+    ],
+    "kind": "evidence",
+    "response": {
+      "text": "Competitive bidding requires three quotes.",
+      "kind": "evidence",
+      "refs": [
+        "C15"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "question": "How much for 9 units of B104?",
+    "expected": [
+      "108"
+    ],
+    "kind": "evidence",
+    "response": {
+      "text": "B104 \u00b7 9 \u00d7 12 USD = 108 USD",
+      "kind": "evidence",
+      "refs": [
+        "C4"
+      ],
+      "tools": [
+        "csv",
+        "calculator"
+      ],
+      "total": "108"
+    },
+    "passed": true
+  },
+  {
+    "question": "How much for D107 and A102?",
+    "expected": [],
+    "kind": "clarify",
+    "response": {
+      "text": "Please specify a single unique product code.",
+      "kind": "clarify",
+      "refs": [
+        "C2",
+        "C7"
+      ],
+      "tools": [
+        "csv"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "question": "How much does ZX908 cost?",
+    "expected": [],
+    "kind": "refuse",
+    "response": {
+      "text": "I couldn't verify that in the supplied documents.",
+      "kind": "refuse",
+      "refs": []
+    },
+    "passed": true
+  },
+  {
+    "question": "How long is the lead time for C106?",
+    "expected": [
+      "leaddays: 6"
+    ],
+    "kind": "evidence",
+    "response": {
+      "text": "SKU: C106 | Item: Headset | Vendor: Cedar | USD: 65 | LeadDays: 6",
+      "kind": "evidence",
+      "refs": [
+        "C6"
+      ],
+      "tools": [
+        "csv"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "question": "What are the payment terms?",
+    "expected": [
+      "thirty days"
+    ],
+    "kind": "evidence",
+    "response": {
+      "text": "Standard payment terms are thirty days.",
+      "kind": "evidence",
+      "refs": [
+        "C12"
+      ]
+    },
+    "passed": true
+  }
+]

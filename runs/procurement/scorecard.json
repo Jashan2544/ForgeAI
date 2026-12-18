@@ -1,0 +1,14 @@
+{
+  "baseline": 87.1,
+  "final": 100.0,
+  "holdout": 100.0,
+  "cases": 31,
+  "unique": 31,
+  "holdout_count": 5,
+  "model_cases": 5,
+  "judge": "llama3.2:1b",
+  "reviewed": 5,
+  "disagreements": 5,
+  "failures": {},
+  "without_overrides": 83.9
+}

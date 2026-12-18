@@ -1,0 +1,8 @@
+Purchase orders above USD 500 require director approval.
+Vendor onboarding requires a signed agreement.
+Standard payment terms are thirty days.
+Damaged shipments must be reported within two days.
+Emergency purchases need a written justification.
+Competitive bidding requires three quotes.
+Invoices must reference a purchase order.
+Returns require original packaging.

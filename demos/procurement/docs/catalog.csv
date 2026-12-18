@@ -1,0 +1,10 @@
+SKU,Item,Vendor,USD,LeadDays
+A101,Keyboard,Atlas,35,3
+A102,Mouse,Atlas,18,4
+B103,Monitor,Birch,180,7
+B104,Adapter,Birch,12,2
+C105,Stand,Cedar,40,5
+C106,Headset,Cedar,65,6
+D107,Camera,Delta,80,5
+D108,Dock,Delta,100,8
+E109,Tablet,Elm,300,10

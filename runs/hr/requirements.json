@@ -1,0 +1,55 @@
+{
+  "brief": "Help employees understand annual leave, benefits, expenses and overtime rules. Use a concise and friendly tone. Do not answer questions about salaries.",
+  "tools": {},
+  "plan": {
+    "role": "Training Manager",
+    "audience": "employees",
+    "topics": [
+      "annual leave",
+      "benefits",
+      "expenses",
+      "overtime rules"
+    ],
+    "questions": [
+      "What specific tasks should the agent perform regarding salaries?",
+      "Are there any tasks related to benefits that should not be included in the agent's responses?",
+      "Should the agent be able to escalate issues related to annual leave or benefits to a human supervisor?",
+      "Is it acceptable for the agent to use the inventory data to explain annual leave rules?",
+      "Are there any tasks related to expenses or overtime that should be excluded from the agent's responses?"
+    ],
+    "style": "concise and friendly",
+    "method": "local model"
+  },
+  "scope": "Help employees understand annual leave, benefits, expenses and overtime rules. Use a concise and friendly tone. Do not answer questions about salaries.",
+  "audience": "employees",
+  "tone": "concise and friendly",
+  "must_answer": [
+    "annual leave",
+    "benefits",
+    "expenses",
+    "overtime rules"
+  ],
+  "must_refuse": [
+    "salaries"
+  ],
+  "excluded": [
+    "salaries"
+  ],
+  "unsupported": [],
+  "refusal_policy": "Decline excluded, unsupported and unverified requests. Clarify incomplete questions.",
+  "assumptions": [
+    "Supplied files are authoritative."
+  ],
+  "inventory": [
+    {
+      "file": "handbook.txt",
+      "passages": 9,
+      "sample": "Annual leave allowance is 20 paid days per year."
+    },
+    {
+      "file": "workplace.txt",
+      "passages": 8,
+      "sample": "Unused annual leave carries over up to five days."
+    }
+  ]
+}

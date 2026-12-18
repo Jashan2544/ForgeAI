@@ -1,0 +1,81 @@
+{
+  "rejected": [],
+  "matched": [
+    "approval",
+    "onboarding",
+    "order",
+    "payment",
+    "returns",
+    "sku",
+    "terms",
+    "vendor"
+  ],
+  "unmatched": [
+    "advice",
+    "calculate",
+    "concise",
+    "look",
+    "not",
+    "prices",
+    "professional",
+    "purchasing",
+    "staff",
+    "tone",
+    "totals",
+    "up",
+    "use",
+    "warranty"
+  ],
+  "best_similarity": 0.428951233625412,
+  "topics": [
+    {
+      "topic": "vendor prices by SKU",
+      "status": "evidence found",
+      "sources": [
+        "C9",
+        "C8",
+        "C7"
+      ]
+    },
+    {
+      "topic": "calculate order totals",
+      "status": "tool supported",
+      "sources": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "topic": "explain approval rules",
+      "status": "evidence found",
+      "sources": [
+        "C10"
+      ]
+    },
+    {
+      "topic": "vendor onboarding",
+      "status": "evidence found",
+      "sources": [
+        "C11",
+        "C9",
+        "C8"
+      ]
+    },
+    {
+      "topic": "payment terms",
+      "status": "evidence found",
+      "sources": [
+        "C12",
+        "C16"
+      ]
+    },
+    {
+      "topic": "returns",
+      "status": "evidence found",
+      "sources": [
+        "C17"
+      ]
+    }
+  ]
+}
